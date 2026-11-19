@@ -6,7 +6,7 @@ RDR2 has upscaling (DLSS and FSR 2) but no frame generation. This mod adds it: i
 
 > **You must download 6 NVIDIA files yourself.** This repo only contains the mod (`version.dll`). The NVIDIA Streamline files it needs aren't included; you get them for free from NVIDIA's official release (step 2 below).
 
-Tested on a MacBook Air M4 (macOS 27, CrossOver with D3DMetal 3 / GPTK 3, 100 Hz display): **about 70 fps with FSR 2 Performance**, looking close to native 1080p. It will probably also work in other Wine-based launchers and wrappers that use D3DMetal with DLSS/MetalFX support, but only CrossOver has been tested.
+Tested on a MacBook Air M4 (macOS 27, CrossOver with D3DMetal 3 / GPTK 3, 100 Hz display): **about 70 fps with DLSS (MetalFX) Quality at High settings**, and about 70 fps with FSR 2 Performance at Low settings, at 1080p. It will probably also work in other Wine-based launchers and wrappers that use D3DMetal with DLSS/MetalFX support, but only CrossOver has been tested.
 
 **Before you start:**
 - **Turn on FSR 2 or DLSS in the game's graphics settings.** Both work well; pick whichever you like. With neither on, there's no frame generation.
